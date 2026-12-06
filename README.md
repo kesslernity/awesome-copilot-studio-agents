@@ -311,6 +311,7 @@ it read their private files.
   agent belongs here at all. Two short books, $39 rather than $48 apart: a 5-question pre-flight
   check, a use-case scoring matrix and a 12-signal red-flag list, then 12 instruction-block
   patterns, the 8 named ways those blocks break, and a scaffold that fits the 8,000-character cap.
+- **Above the ladder, one organisation licence each, no seat count:** [System 1: Rollout & Adoption, $299](https://store.kesslernity.com/l/system-1-rollout-adoption?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system1_paid_block), [System 2: AI FinOps & Process Triage, $449](https://store.kesslernity.com/l/system-2-finops-process-triage?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system2_paid_block), [System 3: Agent Security, Governance & Continuity, $499](https://store.kesslernity.com/l/system-3-security-governance-continuity?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system3_paid_block), the [Departmental Pack, $249](https://store.kesslernity.com/l/departmental-pack?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=departmental_pack_paid_block) (the five AI Stacks at organisation edition), or the [Complete Suite, $895](https://store.kesslernity.com/l/complete-enterprise-ai-suite?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=complete_suite_paid_block) with all of it.
 
 ---
 
