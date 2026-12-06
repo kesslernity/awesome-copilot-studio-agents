@@ -86,7 +86,7 @@ All agents preserve standard deal and finance acronyms in both English and Frenc
 4. **Add your approval matrix names** (committee names, thresholds) to the Deal Requirements Navigator's collected inputs if your bank routes approvals by named committee.
 5. **Additional languages:** the pack ships EN/FR per library standard; the LANGUAGE RULES block in each agent is the place to add a third working language if your desk needs one.
 
-Optional, paid: if your changes go further than the steps above and you rewrite an instruction block, the [From Decision to Deployment](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=pack_page&utm_campaign=studio_repo&utm_content=decision_deployment_pack_investment_banking) bundle, $39, two short books that include 12 instruction-block patterns, the 8 named ways those blocks break, and a scaffold that fits the 8,000-character cap. I am the author and the seller.
+Optional, paid: if your changes go further than the steps above and you rewrite an instruction block, the [From Decision to Deployment](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=pack_page&utm_campaign=studio_repo&utm_content=decision_deployment_pack_investment_banking) bundle, $39, two short books that include 12 instruction-block patterns and a scaffold that fits the 8,000-character cap. I am the author and the seller.
 
 ---
 

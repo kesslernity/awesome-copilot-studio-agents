@@ -59,7 +59,7 @@ The agent was created but does not behave as its file describes. Five checks, in
 2. **Connect the required knowledge source.** Agents marked Required in the Knowledge column will not answer outside that source. Connect the SharePoint site before publishing.
 3. **Check the licence.** Every agent here needs a Microsoft 365 Copilot licence. On Copilot Chat without it, use the Copilot Chat agents library listed under Related Resources.
 4. **Advanced agents need their connection.** The Advanced / MCP-Enabled agents need a Microsoft Graph API connection to SharePoint, Outlook or Teams transcripts. Deploy them after the instruction-only agents work.
-5. **Start from a conversation starter.** Each agent file lists starters written to be pasted as they are, and they are what an agent is run against before it is marked tested. If a starter works and your own request does not, compare the two.
+5. **Start from a conversation starter.** Each agent file lists starters written to be pasted as they are. If a starter works and your own request does not, compare the two.
 
 ---
 
