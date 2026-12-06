@@ -33,4 +33,6 @@
 - 📬 **AI at Work**: a short biweekly briefing on Microsoft Copilot and enterprise AI, with tested prompts and one honest insight. [Subscribe](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=page_capture)
 - 📘 **30 free Copilot reference guides**, no sign-up needed. [kesslernity.com/guides](https://www.kesslernity.com/guides?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=page_capture)
 
+Optional, paid: if the question is still whether an agent belongs in a process at all, the [From Decision to Deployment](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=category_page&utm_campaign=studio_repo&utm_content=decision_deployment_category_index) bundle, $39, two short books that start with a 5-question pre-flight check and a use-case scoring matrix. I am the author and the seller.
+
 **Built by [Mathieu Kessler](https://www.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=page_footer)**

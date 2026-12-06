@@ -51,6 +51,16 @@ Every agent in this library:
 
 > You can also create agents via [Copilot Studio](https://copilotstudio.microsoft.com) for advanced configuration (additional knowledge sources, actions, authentication). For instruction-only agents in this library, the built-in Agent Builder is sufficient.
 
+### If the agent does not follow its instructions
+
+The agent was created but does not behave as its file describes. Five checks, in this order:
+
+1. **Paste the whole block, and only the block.** Copy everything inside the fenced block under `## Instructions` in the agent's file, nothing above or below it. The field holds 8,000 characters and anything beyond is truncated. Every block here fits; if you added your own rules, count again.
+2. **Connect the required knowledge source.** Agents marked Required in the Knowledge column will not answer outside that source. Connect the SharePoint site before publishing.
+3. **Check the licence.** Every agent here needs a Microsoft 365 Copilot licence. On Copilot Chat without it, use the Copilot Chat agents library listed under Related Resources.
+4. **Advanced agents need their connection.** The Advanced / MCP-Enabled agents need a Microsoft Graph API connection to SharePoint, Outlook or Teams transcripts. Deploy them after the instruction-only agents work.
+5. **Start from a conversation starter.** Each agent file lists starters written to be pasted as they are. If a starter works and your own request does not, compare the two.
+
 ---
 
 **Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=hero) is the four-step loop these agents automate. Worth reading before you hand any of it to an agent that runs unattended. Deploying, not just prompting? The [Day-0 Readiness Gate](https://www.kesslernity.com/copilot-day0-readiness?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=day0) is the eight-check gate to pass first, free.

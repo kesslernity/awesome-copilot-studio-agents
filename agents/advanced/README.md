@@ -19,4 +19,4 @@ These are the agents that read things they were not pointed at. An email triage 
 thread. A SharePoint knowledge agent inherits whatever permissions its source has, including the
 ones somebody set wrong two years ago.
 
-[Govern Your Agents](https://store.kesslernity.com/l/govern-your-agents?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=agents_advanced_a) is about that boundary. $47, one-time.
+[Govern Your Agents](https://store.kesslernity.com/l/govern-your-agents?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=agents_advanced_a) is about that boundary. From $39, one-time.
