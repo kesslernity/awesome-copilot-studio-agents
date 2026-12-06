@@ -90,6 +90,8 @@ Agents in this pack are calibrated for:
 5. **Swap the SCOPE framework** in the EPC Prompt Coach for your in-house prompting frame if you have one, and keep the Source-first rule, which is the part that fixes most failures.
 6. **Additional languages:** the pack ships EN/FR per library standard. The LANGUAGE RULES block in each agent is where a third working language goes.
 
+Optional, paid: if your changes go further than the steps above and you rewrite an instruction block, the [From Decision to Deployment](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=pack_page&utm_campaign=studio_repo&utm_content=decision_deployment_pack_epc_energy) bundle, $39, two short books that include 12 instruction-block patterns, the 8 named ways those blocks break, and a scaffold that fits the 8,000-character cap. I am the author and the seller.
+
 ---
 
 ## Source Material
