@@ -398,3 +398,11 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [AUTHORING-CHECKLIST.md](AUTHORING-CH
 ---
 
 *awesome-copilot-studio-agents · v2.0 · 2026*
+
+---
+
+Free to use under this repository's license. No account, no email.
+
+Running Copilot inside one organization? Ready-made rollout, cost and agent-security kits: [kesslernity.com/store](https://www.kesslernity.com/store?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-studio-agents&utm_content=footer)
+
+Delivering Copilot work for clients? [Partner Practice](https://www.kesslernity.com/partners?utm_source=github&utm_medium=readme&utm_campaign=awesome-copilot-studio-agents&utm_content=footer) licenses the kits for paid client work.
