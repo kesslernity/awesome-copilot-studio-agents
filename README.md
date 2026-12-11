@@ -2,12 +2,18 @@
 
 > **103 production-ready declarative agents for Microsoft 365 Copilot.**
 > Paste each instruction block into Copilot Studio → New agent → Instructions field.
-> No coding required. Deploy in minutes.
+> No coding required. Test each agent in your own tenant before you roll it out.
 
 [![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-studio-agents?style=flat-square)](https://github.com/kesslernity/awesome-copilot-studio-agents)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
 > **103 production-ready agents across 17 domains and two industry packs: EPC & Energy and Investment Banking & M&A.** See [AGENTS.md](AGENTS.md) for the complete library.
+
+**Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
+
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+
+**On other platforms:** [Mistral Vibe agent profiles](https://github.com/kesslernity/awesome-mistral-vibe-agents?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=sibling_mistral) · [the same roles on Copilot and Mistral, side by side](https://github.com/kesslernity/agent-desks?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=sibling_desks)
 
 ---
 
