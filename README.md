@@ -1,13 +1,13 @@
 # Awesome Copilot Studio Agents
 
-> **103 production-ready declarative agents for Microsoft 365 Copilot.**
+> **108 production-ready declarative agents for Microsoft 365 Copilot.**
 > Paste each instruction block into Copilot Studio → New agent → Instructions field.
 > No coding required. Test each agent in your own tenant before you roll it out.
 
 [![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-studio-agents?style=flat-square)](https://github.com/kesslernity/awesome-copilot-studio-agents)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-> **103 production-ready agents across 17 domains and two industry packs: EPC & Energy and Investment Banking & M&A.** See [AGENTS.md](AGENTS.md) for the complete library.
+> **108 production-ready agents across 17 domains and two industry packs: EPC & Energy and Investment Banking & M&A.** See [AGENTS.md](AGENTS.md) for the complete library.
 
 **Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
 
@@ -266,7 +266,7 @@ The agent was created but does not behave as its file describes. Five checks, in
 
 ### EPC & Energy
 
-**4 agents, available now.** A project-team suite for Engineering, Procurement, and Construction projects in the energy sector: prompt coaching that fixes the missing-source failure, status reports written by phase, risk registers with the categories generic tools omit, and document review that lists every open HOLD. EPC acronyms preserved in EN and FR, and the HSE fence throughout: no permit, no sign-off, no classification, and a risk register that never passes for a HAZOP or a JSA.
+**9 agents, available now.** A project-team suite for Engineering, Procurement, and Construction projects in the energy sector: prompt coaching that fixes the missing-source failure, status reports written by phase, risk registers with the categories generic tools omit, document review that lists every open HOLD, and five bid and contract checkers that find what a bid missed in the site data, the contract, the specification, the vendor quotes and the change register. EPC acronyms preserved in EN and FR, and the HSE fence throughout: no permit, no sign-off, no classification, and a risk register that never passes for a HAZOP or a JSA.
 
 | # | Agent | Description | Audience | Knowledge | Invoke |
 |---|-------|-------------|----------|-----------|--------|
@@ -274,6 +274,11 @@ The agent was created but does not behave as its file describes. Five checks, in
 | 101 | [**EPC Status Reporter**](agents/industry/epc-energy/epc-status-reporter.md) | Status reports by phase: deliverables through IFR/IFA/IFC, PO and vendor documents, installed quantities vs MTO, systems handed over | PMs / Project Controls / Leadership | Optional: project SharePoint | `@EPC Status Reporter ...` |
 | 102 | [**EPC Risk Register**](agents/industry/epc-energy/epc-risk-register.md) | Build, score and review registers on a 5x5 matrix with interface, vendor, permitting, logistics and marine categories (never a safety study) | PMs / Project Controls / Package Engineers | None | `@EPC Risk Register ...` |
 | 103 | [**EPC Document Reviewer**](agents/industry/epc-energy/epc-document-reviewer.md) | Comment sheet against eight criteria: every open HOLD listed, tag and unit consistency, revision status vs content maturity | Engineers / Document Control / PMs | None | `@EPC Document Reviewer ...` |
+| 104 | [**Site Conditions Checker**](agents/industry/epc-energy/site-conditions-checker.md) | Check a bid against the owner's site data: both ends of every temperature range, frost, permafrost, snow, derating, road bans and work windows | Proposal / Bid Engineers | None | `@Site Conditions Checker ...` |
+| 105 | [**Contract Risk Checker**](agents/industry/epc-energy/contract-risk-checker.md) | Find the contract risks the bid has not priced: uncapped liabilities, LDs, time bars, deleted clauses, order of precedence (not legal advice) | Commercial / Contracts | None | `@Contract Risk Checker ...` |
+| 106 | [**Spec Clarity Checker**](agents/industry/epc-energy/spec-clarity-checker.md) | List every tender line a bidder cannot price, with a clarification question ready to send | Bid Engineers / Discipline Leads | None | `@Spec Clarity Checker ...` |
+| 107 | [**Vendor Document Checker**](agents/industry/epc-energy/vendor-document-checker.md) | Check quotes against the requisition for hidden deviations, exclusions, site ratings and commercial terms before the bid tab | Procurement / Package Engineers | None | `@Vendor Document Checker ...` |
+| 108 | [**Change Order Checker**](agents/industry/epc-energy/change-order-checker.md) | Check change requests for scope, instruction, notice deadlines and evidence, and find the changes nobody raised (not legal advice) | Contracts / PMs / Project Controls | None | `@Change Order Checker ...` |
 
 [**View the EPC & Energy Agent Pack →**](agents/industry/epc-energy/README.md)
 
@@ -336,7 +341,7 @@ it read their private files.
 
 ## Full Library
 
-The library contains 103 agents across 17 domains and two industry packs, EPC & Energy and Investment Banking & M&A. See [AGENTS.md](AGENTS.md) for the complete index with links to every agent.
+The library contains 108 agents across 17 domains and two industry packs, EPC & Energy and Investment Banking & M&A. See [AGENTS.md](AGENTS.md) for the complete index with links to every agent.
 
 ---
 
@@ -393,7 +398,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [AUTHORING-CHECKLIST.md](AUTHORING-CH
 
 ## Quick Links
 
-- **[Agent Library](AGENTS.md)**: complete index of all 103 agents with links
+- **[Agent Library](AGENTS.md)**: complete index of all 108 agents with links
 - **[Authoring Checklist](AUTHORING-CHECKLIST.md)**: standards for contributing agents
 - **[Contributing Guide](CONTRIBUTING.md)**: submission process
 - **[AI at Work Newsletter](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=quicklinks)**: biweekly GenAI briefing
