@@ -1,13 +1,13 @@
 # Awesome Copilot Studio Agents
 
-> **108 production-ready declarative agents for Microsoft 365 Copilot.**
+> **109 production-ready declarative agents for Microsoft 365 Copilot.**
 > Paste each instruction block into Copilot Studio → New agent → Instructions field.
 > No coding required. Deploy in minutes.
 
 [![GitHub stars](https://img.shields.io/github/stars/kesslernity/awesome-copilot-studio-agents?style=flat-square)](https://github.com/kesslernity/awesome-copilot-studio-agents)
 [![License: CC BY-SA 4.0](https://img.shields.io/badge/License-CC%20BY--SA%204.0-lightgrey.svg)](https://creativecommons.org/licenses/by-sa/4.0/)
 
-> **108 production-ready agents across 17 domains and two industry packs: EPC & Energy and Investment Banking & M&A.** See [AGENTS.md](AGENTS.md) for the complete library.
+> **109 production-ready agents across 17 domains and two industry packs: EPC & Energy and Investment Banking & M&A.** See [AGENTS.md](AGENTS.md) for the complete library.
 
 ---
 
@@ -36,7 +36,7 @@ Rolling it out across a team? One purchase covers your organisation's internal u
 
 ## The Craft Behind These Agents
 
-Every one of the 108 agents in this library lives inside the same 8,000-character limit and the same failure modes. When your own instruction block drifts, runs long, or won't hold its output format, the fix is a pattern rather than more instructions.
+Every one of the 109 agents in this library lives inside the same 8,000-character limit and the same failure modes. When your own instruction block drifts, runs long, or won't hold its output format, the fix is a pattern rather than more instructions.
 
 **[Agent Instruction Block Design Guide](https://www.kesslernity.com/products/agent-instruction-block-design-guide?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=agents_md)** ($19): 12 design patterns with before/after rewrites, the 8 named ways instruction blocks break, the 8,000-character constraint solved, a reusable scaffold, 5 full worked rewrites, and a 10-question deployment test. Covers Agent Builder vs Copilot Studio and every field limit.
 
@@ -83,6 +83,7 @@ Every agent in this library:
 | 40 | [**Executive Briefing Builder**](agents/writing-communication/executive-briefing-builder.md) | Compress long reports or email threads into a one-page C-suite brief | Leadership / Chiefs of Staff / EAs | None | `@Executive Briefing ...` |
 | 41 | [**Tone Calibrator**](agents/writing-communication/tone-calibrator.md) | Adjust the register of any text to match a specified audience | All Staff | None | `@Tone Calibrator ...` |
 | 99 | [**Brand Voice Enforcer**](agents/writing-communication/brand-voice-enforcer.md) | Check content against a defined brand voice guide, every deviation cited to the rule, with a corrected version | Comms / Marketing / Content Teams | None | `@Brand Voice Enforcer ...` |
+| 109 | [**Zara**](agents/writing-communication/zara.md) | Turn technical messages into plain English, find the catch in vendor pitches, and check your own draft before you send it | All Staff | None | `@Zara ...` |
 
 ### Project Management
 
@@ -304,7 +305,7 @@ Every agent in this library:
 
 ## Full Library
 
-The library contains 108 agents across 17 domains and two industry packs, EPC & Energy and Investment Banking & M&A. See [AGENTS.md](AGENTS.md) for the complete index with links to every agent.
+The library contains 109 agents across 17 domains and two industry packs, EPC & Energy and Investment Banking & M&A. See [AGENTS.md](AGENTS.md) for the complete index with links to every agent.
 
 ---
 
@@ -363,7 +364,7 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) and [AUTHORING-CHECKLIST.md](AUTHORING-CH
 
 ## Quick Links
 
-- **[Agent Library](AGENTS.md)**: complete index of all 108 agents with links
+- **[Agent Library](AGENTS.md)**: complete index of all 109 agents with links
 - **[Authoring Checklist](AUTHORING-CHECKLIST.md)**: standards for contributing agents
 - **[Contributing Guide](CONTRIBUTING.md)**: submission process
 - **[AI at Work Newsletter](https://newsletter.kesslernity.com/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=agents_md_ql)**: biweekly GenAI briefing

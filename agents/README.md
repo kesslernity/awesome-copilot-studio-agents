@@ -23,7 +23,7 @@
 - [**Sales**](sales/): 8 agents
 - [**Strategy and Executive**](strategy-executive/): 4 agents
 - [**Trade Compliance**](trade-compliance/): 4 agents
-- [**Writing and Communication**](writing-communication/): 7 agents
+- [**Writing and Communication**](writing-communication/): 8 agents
 
 ---
 
