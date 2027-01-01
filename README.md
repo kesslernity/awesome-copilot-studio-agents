@@ -11,7 +11,7 @@
 
 **Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_free) is the four-step loop everything below assumes. One printable page.
 
-**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
+**Rolling Copilot out?** [The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=first_screen_paid): field guides, a 90-day plan and governance templates.
 
 **On other platforms:** [Mistral Vibe agent profiles](https://github.com/kesslernity/awesome-mistral-vibe-agents?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=sibling_mistral) · [the same roles on Copilot and Mistral, side by side](https://github.com/kesslernity/agent-desks?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=sibling_desks)
 
@@ -71,7 +71,7 @@ The agent was created but does not behave as its file describes. Five checks, in
 
 **Start here, free:** [Copilot on One Page](https://www.kesslernity.com/copilot-on-one-page?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=hero) is the four-step loop these agents automate. Worth reading before you hand any of it to an agent that runs unattended. Deploying, not just prompting? The [Day-0 Readiness Gate](https://www.kesslernity.com/copilot-day0-readiness?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=day0) is the eight-check gate to pass first, free.
 
-**Then, if you're rolling Copilot out:** [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together. Use code BUNDLEQ4 for 15% off until 31 December 2026.
+**Then, if you're rolling Copilot out:** [The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=hero_next): The M365 Copilot Deployment Kit, The Real Cost of Copilot and The Honest M365 Copilot Kit together.
 
 **Free tools, same author:** [AI Seat Index](https://aiseatindex.com/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=free_tools) (enterprise AI seat prices, minimums and governance terms, each sourced and dated) · [EOL Watch](https://eolwatch.dev/?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=free_tools) (cloud service retirements and end of support dates across Azure, AWS, GCP and OCI, each linked to its source)
 
@@ -312,18 +312,17 @@ instruction block so it holds when somebody asks it something you did not antici
 who gets a licence, what Copilot can already see, and what you say to the person who asks whether
 it read their private files.
 
-- **[The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle/BUNDLEQ4?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_bundle)**, recommended if you are rolling Copilot out
+- **[The Copilot Rollout Bundle, $99](https://store.kesslernity.com/l/copilot-rollout-bundle?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_bundle)**, recommended if you are rolling Copilot out
   across a tenant. The Deployment Kit, The Real Cost of Copilot and the Honest Kit together,
-  $99 instead of $145. Use code BUNDLEQ4 for 15% off until 31 December 2026: $84.15.
-- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi/KITORG26?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_kit)** on its own: 29 field guides, a 90-day rollout
+  $99 instead of $145.
+- **[The M365 Copilot Deployment Kit, $97](https://store.kesslernity.com/l/kpfpi?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_kit)** on its own: 29 field guides, a 90-day rollout
   roadmap, 10 agent templates with notes on what breaks in week one, a governance checklist and the
   ROI conversation for the budget meeting. One-time, no subscription, and the licence covers
-  internal use across your organisation rather than one seat. Use code KITORG26 for 15% off until 31 December 2026: $82.45.
-- **[From Decision to Deployment, $39](https://store.kesslernity.com/l/oocxx/DOORQ4?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_door)** if the question is still whether an
+  internal use across your organisation rather than one seat.
+- **[From Decision to Deployment, $39](https://store.kesslernity.com/l/oocxx?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=paid_block_door)** if the question is still whether an
   agent belongs here at all. Two short books, $39 rather than $48 apart: a 5-question pre-flight
   check, a use-case scoring matrix and a 12-signal red-flag list, then 12 instruction-block
   patterns, the 8 named ways those blocks break, and a scaffold that fits the 8,000-character cap.
-  Code DOORQ4, 15% off until 31 December 2026: $33.15.
 - **Above the ladder, one organisation licence each, no seat count:** [System 1: Rollout & Adoption, $299](https://store.kesslernity.com/l/system-1-rollout-adoption?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system1_paid_block), [System 2: AI FinOps & Process Triage, $449](https://store.kesslernity.com/l/system-2-finops-process-triage?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system2_paid_block), [System 3: Agent Security, Governance & Continuity, $499](https://store.kesslernity.com/l/system-3-security-governance-continuity?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=system3_paid_block), the [Departmental Pack, $249](https://store.kesslernity.com/l/departmental-pack?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=departmental_pack_paid_block) (the five AI Stacks at organisation edition), or the [Complete Suite, $895](https://store.kesslernity.com/l/complete-enterprise-ai-suite?utm_source=github&utm_medium=readme&utm_campaign=studio_repo&utm_content=complete_suite_paid_block) with all of it.
 
 **Which one first:** the Bundle if you own the rollout end to end, the Kit alone if someone else already owns the cost model.
